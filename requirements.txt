@@ -1,0 +1,2 @@
+pyserial==3.5
+revpimodio2==2.8.0
